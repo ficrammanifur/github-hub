@@ -57,6 +57,7 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [Filling-Machine-Web-Control](https://github.com/ficrammanifur/Filling-Machine-Web-Control) — 
 
 ## Lain-lain
+- [TB-Care-Box](https://github.com/ficrammanifur/TB-Care-Box) — 
 - [ev-fleet-telemetry](https://github.com/ficrammanifur/ev-fleet-telemetry) — 
 - [github-hub](https://github.com/ficrammanifur/github-hub) — 
 - [miniosiloscop-pico-esp32generator](https://github.com/ficrammanifur/miniosiloscop-pico-esp32generator) — 
@@ -114,5 +115,4 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [Waterrr-Quality](https://github.com/ficrammanifur/Waterrr-Quality) — 
 - [hris-system](https://github.com/ficrammanifur/hris-system) — 
 - [BPM_SP02_MONITOR](https://github.com/ficrammanifur/BPM_SP02_MONITOR) — 
-- [esp32-rfid-face-recognition](https://github.com/ficrammanifur/esp32-rfid-face-recognition) — 
 
