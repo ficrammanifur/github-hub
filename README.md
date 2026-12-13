@@ -3,13 +3,13 @@
 Daftar semua repositori saya, otomatis diperbarui 🚀
 
 ## Web & Frontend
+- [ficram-portfolio](https://github.com/ficrammanifur/ficram-portfolio) — web ficrammanifur
 - [flutter-interactive-portfolio](https://github.com/ficrammanifur/flutter-interactive-portfolio) — 
 - [frontend](https://github.com/ficrammanifur/frontend) — 
 - [PORTFOLIOO](https://github.com/ficrammanifur/PORTFOLIOO) — 
 - [pemilu-himate-login](https://github.com/ficrammanifur/pemilu-himate-login) — 
 - [himate-evote](https://github.com/ficrammanifur/himate-evote) — 
 - [flutter-project](https://github.com/ficrammanifur/flutter-project) — 
-- [ficram-portfolio](https://github.com/ficrammanifur/ficram-portfolio) — web ficrammanifur
 
 ## Backend & API
 - [my-fastap-app](https://github.com/ficrammanifur/my-fastap-app) — 
@@ -54,9 +54,12 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [alalalala](https://github.com/ficrammanifur/alalalala) — 
 - [Real-Madrid-Match-Predictor](https://github.com/ficrammanifur/Real-Madrid-Match-Predictor) — 
 - [soundhoregg](https://github.com/ficrammanifur/soundhoregg) — 
-- [Filling-Machine-Web-Control](https://github.com/ficrammanifur/Filling-Machine-Web-Control) — 
 
 ## Lain-lain
+- [raspi5-kode](https://github.com/ficrammanifur/raspi5-kode) — 
+- [time-series-raspi5](https://github.com/ficrammanifur/time-series-raspi5) — 
+- [register](https://github.com/ficrammanifur/register) — Grab your own sweet-looking '.is-a.dev' subdomain.
+- [TB-Care-Box](https://github.com/quixoteapel-cyber/TB-Care-Box) — 
 - [TB-Care-Box](https://github.com/ficrammanifur/TB-Care-Box) — 
 - [ev-fleet-telemetry](https://github.com/ficrammanifur/ev-fleet-telemetry) — 
 - [github-hub](https://github.com/ficrammanifur/github-hub) — 
@@ -112,7 +115,4 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [gembot-core-v1.0](https://github.com/ficrammanifur/gembot-core-v1.0) — 
 - [sign-language-recognition](https://github.com/ficrammanifur/sign-language-recognition) — 
 - [Gemini-chatbot-API-2](https://github.com/ficrammanifur/Gemini-chatbot-API-2) — 
-- [Waterrr-Quality](https://github.com/ficrammanifur/Waterrr-Quality) — 
-- [hris-system](https://github.com/ficrammanifur/hris-system) — 
-- [BPM_SP02_MONITOR](https://github.com/ficrammanifur/BPM_SP02_MONITOR) — 
 
