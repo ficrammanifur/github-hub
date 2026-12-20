@@ -54,29 +54,26 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [alalalala](https://github.com/ficrammanifur/alalalala) — 
 - [Real-Madrid-Match-Predictor](https://github.com/ficrammanifur/Real-Madrid-Match-Predictor) — 
 - [soundhoregg](https://github.com/ficrammanifur/soundhoregg) — 
+- [Filling-Machine-Web-Control](https://github.com/ficrammanifur/Filling-Machine-Web-Control) — 
 
 ## Lain-lain
+- [embedded-systems-collection](https://github.com/ficrammanifur/embedded-systems-collection) — 
+- [esp32-mini-weather-station](https://github.com/ficrammanifur/esp32-mini-weather-station) — 
+- [docs-content](https://github.com/ficrammanifur/docs-content) — Arduino documentation (docs.arduino.cc)
 - [raspi5-kode](https://github.com/ficrammanifur/raspi5-kode) — 
 - [time-series-raspi5](https://github.com/ficrammanifur/time-series-raspi5) — 
 - [register](https://github.com/ficrammanifur/register) — Grab your own sweet-looking '.is-a.dev' subdomain.
 - [TB-Care-Box](https://github.com/quixoteapel-cyber/TB-Care-Box) — 
-- [TB-Care-Box](https://github.com/ficrammanifur/TB-Care-Box) — 
 - [ev-fleet-telemetry](https://github.com/ficrammanifur/ev-fleet-telemetry) — 
 - [github-hub](https://github.com/ficrammanifur/github-hub) — 
-- [miniosiloscop-pico-esp32generator](https://github.com/ficrammanifur/miniosiloscop-pico-esp32generator) — 
 - [Waterrr-Clasificcc](https://github.com/ficrammanifur/Waterrr-Clasificcc) — 
-- [ipod-esp32](https://github.com/ficrammanifur/ipod-esp32) — 
 - [minyak-jelantah](https://github.com/ficrammanifur/minyak-jelantah) — 
-- [camdig](https://github.com/ficrammanifur/camdig) — 
 - [robotic](https://github.com/ficrammanifur/robotic) — 
 - [Embedded-Systems-Roadmap](https://github.com/ficrammanifur/Embedded-Systems-Roadmap) — 
 - [wokwi-basic-embedded](https://github.com/ficrammanifur/wokwi-basic-embedded) — 
-- [esp32-mini-weather-station](https://github.com/ficrammanifur/esp32-mini-weather-station) — 
 - [MicroVoice](https://github.com/ficrammanifur/MicroVoice) — 
 - [matkul](https://github.com/ficrammanifur/matkul) — 
-- [nutrisi-hidroponik-blynk](https://github.com/ficrammanifur/nutrisi-hidroponik-blynk) — 
 - [monitoring-air](https://github.com/ficrammanifur/monitoring-air) — 
-- [dispenser-pintar](https://github.com/ficrammanifur/dispenser-pintar) — 
 - [kultur-social-corner](https://github.com/ficrammanifur/kultur-social-corner) — 
 - [project1](https://github.com/muhammadfarhan25042-lgtm/project1) — 
 - [projectbackup](https://github.com/ficrammanifur/projectbackup) — 
@@ -90,7 +87,6 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [fish-it-notifier](https://github.com/ficrammanifur/fish-it-notifier) — 
 - [SmartPackageBox](https://github.com/ficrammanifur/SmartPackageBox) — 
 - [dashboard-SmartPackageBox](https://github.com/ficrammanifur/dashboard-SmartPackageBox) — 
-- [paket-pintar-esp32](https://github.com/ficrammanifur/paket-pintar-esp32) — 
 - [Go-NAS](https://github.com/ficrammanifur/Go-NAS) — 
 - [auth-security-backend](https://github.com/ficrammanifur/auth-security-backend) — 
 - [auth-security-frontend](https://github.com/ficrammanifur/auth-security-frontend) — 
@@ -115,4 +111,8 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [gembot-core-v1.0](https://github.com/ficrammanifur/gembot-core-v1.0) — 
 - [sign-language-recognition](https://github.com/ficrammanifur/sign-language-recognition) — 
 - [Gemini-chatbot-API-2](https://github.com/ficrammanifur/Gemini-chatbot-API-2) — 
+- [Waterrr-Quality](https://github.com/ficrammanifur/Waterrr-Quality) — 
+- [hris-system](https://github.com/ficrammanifur/hris-system) — 
+- [esp32-rfid-face-recognition](https://github.com/ficrammanifur/esp32-rfid-face-recognition) — 
+- [hydroponic-ai-assistant](https://github.com/ficrammanifur/hydroponic-ai-assistant) — 
 
