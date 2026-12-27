@@ -57,6 +57,7 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [Filling-Machine-Web-Control](https://github.com/ficrammanifur/Filling-Machine-Web-Control) — 
 
 ## Lain-lain
+- [DMDESP](https://github.com/ficrammanifur/DMDESP) — Dot Matrix Display P10 library for ESP8266.
 - [embedded-systems-collection](https://github.com/ficrammanifur/embedded-systems-collection) — 
 - [esp32-mini-weather-station](https://github.com/ficrammanifur/esp32-mini-weather-station) — 
 - [docs-content](https://github.com/ficrammanifur/docs-content) — Arduino documentation (docs.arduino.cc)
@@ -114,5 +115,4 @@ Daftar semua repositori saya, otomatis diperbarui 🚀
 - [Waterrr-Quality](https://github.com/ficrammanifur/Waterrr-Quality) — 
 - [hris-system](https://github.com/ficrammanifur/hris-system) — 
 - [esp32-rfid-face-recognition](https://github.com/ficrammanifur/esp32-rfid-face-recognition) — 
-- [hydroponic-ai-assistant](https://github.com/ficrammanifur/hydroponic-ai-assistant) — 
 
